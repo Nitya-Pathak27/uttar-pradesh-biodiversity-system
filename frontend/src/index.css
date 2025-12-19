@@ -1,0 +1,165 @@
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+
+@keyframes spin {
+  0%{ transform: rotate(0deg); }
+  100%{ transform: rotate(360deg); }
+}
+
+/* SPECIES LIST */
+
+.dashboard-container {
+  min-height: 100vh;
+  background: #020617;
+  padding: 30px;
+}
+
+.dashboard-title {
+  color: #f8fafc;
+  text-align: center;
+  font-size: 30px;
+  margin-bottom: 30px;
+  font-weight: 600;
+}
+
+.species-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+}
+
+.species-card {
+  background: #020617;
+  border-radius: 16px;
+  padding: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.species-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.8);
+}
+
+.species-image {
+  width: 100%;
+  height: 170px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 12px;
+}
+
+.species-card h3 {
+  color: #22c55e;
+  margin-bottom: 8px;
+}
+
+.species-card p {
+  color: #e5e7eb;
+  font-size: 15px;
+  margin: 4px 0;
+}
+
+.status {
+  margin-top: 8px;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  display: inline-block;
+}
+
+.status.endangered {
+  background: #780707;
+  color: white;
+}
+
+.status.vulnerable {
+  background: #f59e0b;
+  color: black;
+}
+
+.status.safe {
+  background: #22c55e;
+  color: #022c22;
+}
+
+.status.extinct {
+  background: #475569;
+  color: #f8fafc;
+}
+
+.status.least {
+  background: #16a34a;
+  color: white;
+}
+
+.status.near {
+  background: #65a30d;
+  color: white;
+}
+
+.status.critically {
+  background: #ab1111;
+  color: white;
+}
+
+/* NAVBAR */
+
+.navbar {
+  background: #020617;
+  color: #e5e7eb;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 2px solid #1e293b;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.8);
+  border-radius: 2px;
+}
+
+.navbar-left {
+  font-size: 20px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.navbar-right {
+  display: flex;
+  gap: 15px;
+}
+
+.navbar-right button {
+  background: #020617;
+  color: #e5e7eb;
+  border: 1px solid #334155;
+  border-radius: 4px;
+  padding: 8px 14px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.8);
+}
+
+.navbar-right button:hover {
+  background: #1e293b;
+}
+
+.navbar-right .logout {
+  background: #7f1d1d;
+  border-color: #991b1b;
+}
+
+.navbar-right .logout:hover {
+  background: #991b1b;
+}
+
+/* Responsive */
+@media (max-width: 760px) {
+  .navbar {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
